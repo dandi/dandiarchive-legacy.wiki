@@ -3,7 +3,7 @@ This is a draft to tune, not yet ready for any public issue/PR on how we could e
 We will grow the collection of services we would like to "connect to"
 - [ ] jupyterhub
 - [ ] binder instance (related: parametrization https://github.com/jupyterhub/binder/issues/175#issuecomment-549070163)
-- [ ] https://github.com/dandi/dandiarchive/issues/68 - bioimagingsuite - for neuroimaging files and later possibly entire BIDS ~~datasets~~ dandisets
+- [ ] https://github.com/dandi/dandiarchive/issues/68 - bioimagingsuite - for neuroimaging files and later possibly entire BIDS ~~datasets~~ dandisets (for a WiP sample, have a look at https://bioimagesuiteweb.github.io/alphaapp/dualviewer.html?repo=https://datasets.datalad.org/labs/haxby/attention)
 
 So we should have a registry of external services which would be associated with particular type(s) of files or entire dandisets.  So, I think it would be nice to establish some "standardized" way to list available services, which could allow in the future to expand the list with additional ones, may be even per particular user/lab.
 
