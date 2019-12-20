@@ -27,20 +27,19 @@ NWB Widgets (Binder):
   extension: nwb
   endpoint: http://mybinder.org/v2/gh/dandi/services/master?urlpath=ipy/widgets.ipyn&paramurl={url}&title=Explore%20{name}
 Bioimagesuite/Viewer:
-  item: file
-  regex: .*\.nii(\.gz|)
-  endpoint: https://bioimagesuiteweb.github.io/webapp/viewer.html?image={url}
-Bioimagesuite/Viewer:
-  item: directory
-  endpoint: https://bioimagesuiteweb.github.io/webapp/viewer.html?repo={url}
+  - item: file
+    regex: .*\.nii(\.gz|)
+    endpoint: https://bioimagesuiteweb.github.io/webapp/viewer.html?image={url}
+  - item: directory
+    endpoint: https://bioimagesuiteweb.github.io/webapp/viewer.html?repo={url}
 Bioimagesuite/DualViewer:
-  item: file
-  regex: .*\.nii(\.gz|)
-  endpoint: https://bioimagesuiteweb.github.io/webapp/dualviewer.html?image={url}
-Bioimagesuite/DualViewer:
-  item: directory
-  endpoint: https://bioimagesuiteweb.github.io/webapp/dulviewer.html?repo={url}
+  - item: file
+    regex: .*\.nii(\.gz|)
+    endpoint: https://bioimagesuiteweb.github.io/webapp/dualviewer.html?image={url}
+  - item: directory
+    endpoint: https://bioimagesuiteweb.github.io/webapp/dulviewer.html?repo={url}
 ```
-Note that in above there are entries with identical names, but with separate definitions for a file and directory.  TODO: RF
+Note that in above, names provide different endpoints depending on the item (file or directory).
+
 Related:
 - what would be the URL we expose - dandi redirect or target (to s3): https://github.com/dandi/dandiarchive/issues/54
