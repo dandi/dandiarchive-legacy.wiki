@@ -1,6 +1,7 @@
 This is a draft to tune, not yet ready for any public issue/PR on how we could establish a registry of "registered services" to link to for any given file/directory/dandiset.
 
 We will grow the collection of services we would like to "connect to"
+- [X] Metacell NWB Explorer [Example](http://nwbexplorer.opensourcebrain.org/nwbfile=https://girder.dandiarchive.org/api/v1/item/5eaa26251fe11561ec13ea18/download)
 - [ ] jupyterhub
 - [ ] binder instance (related: parametrization https://github.com/jupyterhub/binder/issues/175#issuecomment-549070163)
 - [ ] https://github.com/dandi/dandiarchive/issues/68 - bioimagingsuite - for neuroimaging files and later possibly entire BIDS ~~datasets~~ dandisets (for a WiP sample, have a look at https://bioimagesuiteweb.github.io/alphaapp/dualviewer.html?repo=https://datasets.datalad.org/labs/haxby/attention)
